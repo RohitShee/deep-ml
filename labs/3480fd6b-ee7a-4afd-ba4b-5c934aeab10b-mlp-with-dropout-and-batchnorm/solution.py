@@ -15,12 +15,12 @@ class RegularizedMLP(nn.Module):
             nn.ReLU(),
             nn.Dropout(dropout_p),
             # Hidden block 2
-            nn.Linear(hidden_dim, hidden_dim),
-            nn.BatchNorm1d(hidden_dim),
+            nn.Linear(hidden_dim, hidden_dim//2),
+            nn.BatchNorm1d(hidden_dim//2),
             nn.ReLU(),
             nn.Dropout(dropout_p),
             # Output: one logit per sample
-            nn.Linear(hidden_dim, 1),
+            nn.Linear(hidden_dim//2, 1),
         )
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
