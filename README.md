@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**72** solved · 57 problems · 3 labs · 0 math · 12 intuition
+**73** solved · 57 problems · 3 labs · 0 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -93,6 +93,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Is it the math or the memory?](https://www.deep-ml.com/intuition/math-or-memory) | easy | 2026-12-07 | [solution](intuition/math-or-memory-is-it-the-math-or-the-memory) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-07 | [solution](intuition/match-score-match-score) |
 | [The billionaire](https://www.deep-ml.com/intuition/the-billionaire) | easy | 2026-12-09 | [solution](intuition/the-billionaire-the-billionaire) |
+| [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-22 | [solution](intuition/who-did-better-who-did-better) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-08 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
 ---
