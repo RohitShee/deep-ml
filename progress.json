@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:41:52.677Z",
+  "generated_at": "2026-12-23T03:50:08.038Z",
   "items": {
     "problem:112": {
       "kind": "problem",
@@ -962,6 +962,19 @@
       "last_pushed_at": "2026-12-23T03:41:52.010Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:never-say-never": {
+      "kind": "intuition",
+      "id": "never-say-never",
+      "title": "Never say never",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/never-say-never",
+      "path": "intuition/never-say-never-never-say-never",
+      "first_solved_at": "2026-12-23T03:50:07.362Z",
+      "last_pushed_at": "2026-12-23T03:50:07.362Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
