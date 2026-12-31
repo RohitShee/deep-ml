@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**77** solved · 57 problems · 3 labs · 1 math · 16 intuition
+**78** solved · 57 problems · 3 labs · 1 math · 17 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -96,6 +96,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Both lights green](https://www.deep-ml.com/intuition/both-lights-green) | easy | 2026-12-23 | [solution](intuition/both-lights-green-both-lights-green) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-05 | [solution](intuition/fair-share-fair-share) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-11 | [solution](intuition/grade-calculator-grade-calculator) |
+| [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-31 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-21 | [solution](intuition/how-spread-out-how-spread-out) |
 | [Is it the math or the memory?](https://www.deep-ml.com/intuition/math-or-memory) | easy | 2026-12-07 | [solution](intuition/math-or-memory-is-it-the-math-or-the-memory) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-07 | [solution](intuition/match-score-match-score) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:50:32.613Z",
+  "generated_at": "2026-12-31T05:06:49.276Z",
   "items": {
     "problem:112": {
       "kind": "problem",
@@ -999,6 +999,19 @@
       "path": "math/0034-least-squares-and-the-normal-equations",
       "first_solved_at": "2026-12-31T04:50:31.623Z",
       "last_pushed_at": "2026-12-31T04:50:31.623Z"
+    },
+    "intuition:how-much-stretch": {
+      "kind": "intuition",
+      "id": "how-much-stretch",
+      "title": "How much does it stretch?",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/how-much-stretch",
+      "path": "intuition/how-much-stretch-how-much-does-it-stretch",
+      "first_solved_at": "2026-12-31T05:06:48.308Z",
+      "last_pushed_at": "2026-12-31T05:06:48.308Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
